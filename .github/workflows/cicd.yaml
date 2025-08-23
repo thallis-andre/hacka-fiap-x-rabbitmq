@@ -29,8 +29,8 @@ jobs:
         with:
           push: true
           tags: |
-            gm50x/rabbitmq-management-delayed:latest
-            gm50x/rabbitmq-management-delayed:v3${{ github.run_number }}
+            thallisandre439/rabbitmq-management-delayed:latest
+            thallisandre439/rabbitmq-management-delayed:v3${{ github.run_number }}
   deploy:
     name: "Deploy Application"
     runs-on: ubuntu-latest

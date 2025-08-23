@@ -15,7 +15,7 @@ spec:
     spec:
       containers:
         - name: fiap-x-rabbitmq
-          image: thallisandre439/rabbitmq:3-management-delayed
+          image: thallisandre439/rabbitmq-management-delayed:latest
           imagePullPolicy: Always
           envFrom:
             - secretRef:
