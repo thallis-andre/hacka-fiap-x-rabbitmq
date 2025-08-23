@@ -52,6 +52,8 @@ jobs:
 
       - name: Configure Secrets
         run: |
+          export RABBITMQ_USER_B64=$(echo -n "$RABBITMQ_USER" | base64 -w 0)
+          export RABBITMQ_PASS_B64=$(echo -n "$RABBITMQ_PASS" | base64 -w 0)
           envsubst < k8s/app-secrets.template.yaml > k8s/app.secrets.yaml
           kubectl apply -f k8s/app.secrets.yaml
 
